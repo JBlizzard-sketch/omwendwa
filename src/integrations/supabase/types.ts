@@ -22,6 +22,7 @@ export type Database = {
           status: number | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           id: string
           message?: string | null
@@ -44,15 +45,16 @@ export type Database = {
           article_id: string
           created_at: string
           id: string
-          snapshot: Json
+          snapshot: NonNullable<Json>
           version: number
         }
+        ComputedFields: never
         Insert: {
           actor_id?: string | null
           article_id: string
           created_at?: string
           id?: string
-          snapshot: Json
+          snapshot: NonNullable<Json>
           version: number
         }
         Update: {
@@ -60,7 +62,7 @@ export type Database = {
           article_id?: string
           created_at?: string
           id?: string
-          snapshot?: Json
+          snapshot?: NonNullable<Json>
           version?: number
         }
         Relationships: [
@@ -93,6 +95,7 @@ export type Database = {
           summary: string
           urgency: string | null
         }
+        ComputedFields: never
         Insert: {
           assigned_to?: string | null
           consent_privacy?: boolean
@@ -151,6 +154,7 @@ export type Database = {
           updated_at: string
           version: number
         }
+        ComputedFields: never
         Insert: {
           author_name?: string
           category?: string
@@ -204,6 +208,7 @@ export type Database = {
           status: string
           urgency: string | null
         }
+        ComputedFields: never
         Insert: {
           assigned_to?: string | null
           consent_privacy?: boolean
@@ -247,6 +252,7 @@ export type Database = {
           ip_hash: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           consent_at?: string
           created_at?: string
@@ -271,21 +277,22 @@ export type Database = {
           created_at: string
           display_name: string
           id: string
-          notification_preferences: Json
+          notification_preferences: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
           display_name?: string
           id: string
-          notification_preferences?: Json
+          notification_preferences?: NonNullable<Json>
         }
         Update: {
           avatar_url?: string | null
           created_at?: string
           display_name?: string
           id?: string
-          notification_preferences?: Json
+          notification_preferences?: NonNullable<Json>
         }
         Relationships: []
       }
@@ -304,6 +311,7 @@ export type Database = {
           updated_at: string
           visible_at: string
         }
+        ComputedFields: never
         Insert: {
           archived?: boolean
           author_name: string
@@ -351,6 +359,7 @@ export type Database = {
           record_id: string
           record_type: string
         }
+        ComputedFields: never
         Insert: {
           action: string
           actor_id?: string | null
@@ -375,6 +384,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -393,7 +403,7 @@ export type Database = {
     }
     Functions: {
       article_public_index: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           archived: boolean
           slug: string
@@ -413,7 +423,7 @@ export type Database = {
         }
         Returns: boolean
       }
-      is_staff: { Args: never; Returns: boolean }
+      is_staff: { Args: Record<PropertyKey, never>; Returns: boolean }
     }
     Enums: {
       app_role: "admin" | "editor" | "assistant"
