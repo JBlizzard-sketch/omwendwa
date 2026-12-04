@@ -7,66 +7,55 @@ export interface BlogPost {
   readTime: string;
   content: string;
   metaDescription: string;
+  modified?: string;
+  author?: string;
   /** Optional FAQs rendered on the article and published as FAQPage structured data. */
   faqs?: { q: string; a: string }[];
 }
 
 export const blogPosts: BlogPost[] = [
   {
-    faqs: [
-      {
-        q: "Which businesses now pay Digital Services Tax in Kenya?",
-        a: "Digital Services Tax applies at 1.5% of gross transaction value. It previously covered only non-resident digital service providers, but now also applies to resident companies offering digital marketplace services — online marketplaces, payment platforms and digital intermediaries.",
-      },
-      {
-        q: "What is the withholding tax rate on professional fees?",
-        a: "Withholding tax on professional fees paid to resident persons moved from 5% to 7.5%. This covers legal fees, consultancy payments and management fees. Cross-border service payments are withheld at 20%, subject to relief under an applicable Double Taxation Agreement.",
-      },
-      {
-        q: "How often must my business file tax returns now?",
-        a: "The Kenya Revenue Authority requires quarterly digital tax filings for registered businesses, replacing the previous annual filing cycle for SMEs. Companies with turnover below KES 50 million also benefit from a graduated corporate tax rate starting at 15%.",
-      },
-    ],
     slug: "kenya-new-tax-laws-2026",
-    title: "Understanding Kenya's New Tax Laws: What Businesses Need to Know in 2026",
-    excerpt: "The Finance Act 2025 introduced sweeping changes to corporate and individual tax obligations. Here's what every Kenyan business must do to stay compliant.",
+    title: "Kenya Finance Act 2026: Tax Changes and 2027 Filing Deadlines",
+    excerpt: "The Finance Act 2026 is in force, with most provisions effective from July and selected changes beginning in 2027. Here are the official dates and practical checks.",
     category: "Kenyan Law Updates",
     date: "2026-04-10",
-    readTime: "8 min read",
-    metaDescription: "Expert analysis of Kenya's Finance Act 2025 tax changes. Learn what new tax obligations apply to your business and how to stay compliant.",
-    content: `Kenya's Finance Act 2025 brought significant reforms to the country's tax framework, affecting businesses of all sizes. As we move into 2026, understanding these changes is not optional — it is a legal obligation.
+    modified: "2026-12-03",
+    author: "O. Mwendwa & Company Advocates",
+    readTime: "6 min read",
+    metaDescription: "Kenya Finance Act 2026 guide: effective dates, the 30 April individual income tax return deadline from 2027, payment-fee VAT and business preparation.",
+    faqs: [
+      { q: "When did Kenya's Finance Act 2026 take effect?", a: "Most provisions took effect on 1 July 2026. Sections 17, 18 and 24 took effect on 1 January 2027, while section 43 took effect on 1 September 2026. Check the commencement clause and the provision relevant to your circumstances." },
+      { q: "When are individual income tax returns due from 2027?", a: "KRA says individual returns are due by the last day of the fourth month after the year of income. For a calendar-year taxpayer, that is 30 April. KRA says companies and other non-individual taxpayers continue to file by the last day of the sixth month after their accounting period." },
+      { q: "Does the Act change VAT on payment-service fees?", a: "The Act amends the VAT exemption for financial services so that specified payment-processing, settlement, merchant-acquiring, gateway and aggregation services supplied for a fee or commission are excluded from that exemption. Businesses should check the precise service and their VAT position." },
+    ],
+    content: `Kenya's Finance Act, 2026 (Act No. 19 of 2026) was assented to on 23 June 2026. It changes several tax and fee laws, but the start date is not identical for every provision. This article replaces an earlier summary with the enacted Act and current Kenya Revenue Authority (KRA) guidance.
 
-## Key Changes to Corporate Tax
+## The Act has more than one commencement date
 
-The Act introduced a revised corporate tax rate structure for small and medium enterprises. Companies with annual turnover below KES 50 million now benefit from a graduated tax rate, starting at 15% for the first KES 10 million and scaling to the standard 30% rate.
+The Act's commencement clause provides that most sections took effect on **1 July 2026**. Section 43 took effect on **1 September 2026**, while sections 17, 18 and 24 take effect on **1 January 2027**. The KRA's summary identifies 1 January 2027 as the start of new return-filing timelines. Do not assume that one date applies to every amendment.
 
-However, this relief comes with enhanced reporting requirements. The Kenya Revenue Authority (KRA) now mandates quarterly digital tax filings for all registered businesses, replacing the previous annual filing cycle for SMEs.
+## Individual income-tax filing from 2027
 
-## Digital Services Tax Expansion
+KRA says that from 1 January 2027, individual income-tax returns are due by the last day of the fourth month after the year of income. For people using the calendar year, that means **30 April**. KRA's guidance says companies and other non-individual taxpayers continue to file by the last day of the sixth month after the end of their accounting period. Confirm which taxpayer category and accounting period apply before changing a filing calendar.
 
-Perhaps the most impactful change is the expansion of the Digital Services Tax (DST). Previously limited to non-resident digital service providers, the DST now applies to resident companies offering digital marketplace services. The rate remains at 1.5% of gross transaction value.
+## Fees for certain payment services
 
-**What this means for your business:** If you operate any form of online marketplace, payment platform, or digital intermediary service, you are now subject to DST regardless of your physical location within Kenya.
+The Finance Act amends the VAT treatment of financial services. Specified payment-processing, settlement, merchant-acquiring, gateway and aggregation services supplied over software or a platform for a fee or commission are excluded from the relevant financial-services exemption. The legal change concerns the specified service fee; it should not be casually described as a tax on every transfer or payment. Businesses should review provider invoices and confirm the VAT treatment of the service actually supplied.
 
-## Withholding Tax Adjustments
+## A practical review for businesses
 
-Withholding tax rates on professional fees have been adjusted from 5% to 7.5% for payments to resident persons. This affects legal fees, consultancy payments, and management fees.
+- Map the Finance Act provisions that apply to your business and their commencement dates.
+- Update individual return calendars for the April deadline where it applies; keep entity filing dates tied to the accounting period.
+- Review payment-provider contracts and invoices for the named services, and retain supporting tax records.
+- Check the enacted text and current KRA guidance before making a tax decision; this article is not an exhaustive summary of the Act.
 
-For businesses engaging international contractors, the withholding tax on cross-border service payments has increased to 20%, with limited relief available under existing Double Taxation Agreements.
+## Official sources
 
-## Compliance Timeline
+- [Finance Act, 2026 (Act No. 19 of 2026)](https://www.kra.go.ke/images/publications/Finance-Act-2026.pdf)
+- [KRA: Finance Act 2026 — what it means for you](https://www.kra.go.ke/finance-act-2026-what-it-means-for-you)
 
-The KRA has set the following compliance deadlines:
-- **Q1 2026:** All businesses must register for the iTax 3.0 platform
-- **March 2026:** First quarterly filing under the new regime
-- **June 2026:** Deadline for DST registration for affected digital businesses
-- **December 2026:** Full transition to electronic tax invoicing (eTIMS) for all VAT-registered persons
-
-## How We Can Help
-
-At O. Mwendwa & Company Advocates, our tax advisory team works with businesses to ensure full compliance with these new obligations. From restructuring your tax position to representing you before the Tax Appeals Tribunal, we provide end-to-end tax support.
-
-**Don't wait for a KRA audit to discover gaps in your compliance.** Contact us today for a confidential tax health check.`
+This is general legal information, not tax or legal advice for a particular taxpayer.`
   },
   {
     faqs: [
@@ -777,6 +766,127 @@ Annual obligations include:
 At O. Mwendwa & Company, we've helped dozens of entrepreneurs navigate the legal requirements of starting a business in Kenya. From incorporation to tax registration to governance setup, we provide practical, cost-effective legal support that lets you focus on growing your business.
 
 **Starting a business? Let's make sure you start right.** Book a consultation today.`
+  },
+  {
+    slug: "minimum-top-up-tax-kenya-2026-deadline-next-steps",
+    title: "Kenya Minimum Top-Up Tax: What In-Scope Groups Should Do After the 30 November Deadline",
+    excerpt: "KRA set 30 November 2026 for the initial in-scope notification. That date has passed; here is what the official notice says and what affected groups should check next.",
+    category: "Kenyan Law Updates",
+    date: "2026-12-03",
+    modified: "2026-12-03",
+    author: "O. Mwendwa & Company Advocates",
+    readTime: "5 min read",
+    metaDescription: "Kenya minimum top-up tax rules explained for covered multinational groups, including the 30 November 2026 KRA notification deadline and next steps.",
+    faqs: [
+      { q: "Has the initial Kenya Minimum Top-Up Tax notification deadline passed?", a: "Yes. KRA's public notice set 30 November 2026 as the deadline for the initial notification by covered persons. The notice should be checked alongside any later KRA communication." },
+      { q: "Does the Minimum Top-Up Tax apply to every Kenyan business?", a: "No. KRA's notice addresses covered persons who fall within the statutory scope. A Kenyan company should assess its group and tax facts before concluding that it is in or out of scope." },
+      { q: "What if an in-scope group did not notify KRA by 30 November?", a: "The notice does not announce an automatic extension or penalty waiver. The group should promptly verify the latest KRA position and obtain tax advice on its own facts rather than assume the deadline moved." },
+    ],
+    content: `Kenya's Minimum Top-Up Tax (MTT) is a new compliance issue for **covered persons within the statutory scope**—not a blanket filing obligation for every Kenyan business. KRA says the regime was introduced under section 12G of the Income Tax Act and operationalised by the Income Tax (Minimum Top-Up Tax) Regulations, 2026, Legal Notice No. 189.
+
+## The initial notification date has passed
+
+KRA's public notice of 9 November 2026 required covered persons to notify the Commissioner **not later than 30 November 2026**. The notice asks for the group name, the country of the ultimate parent entity, and the Kenyan constituent entities with their PINs. That initial date has now passed.
+
+The notice does not itself state that the deadline has been extended, that late notifications are automatically accepted, or that a penalty is waived. An in-scope group that has not notified should check for later official guidance and contact KRA or its tax adviser promptly. Do not treat silence as an extension.
+
+## Notification is not the only obligation
+
+KRA also says covered persons must file an MTT return, pay any top-up tax due, and comply with the Multilateral Competent Authority Agreement on the Exchange of GloBE Information. Those duties are separate from the initial notification. The timing and calculation can depend on the group's facts and applicable rules.
+
+## Practical next steps for potentially covered groups
+
+- Confirm whether the Kenyan entity is a covered person under section 12G and the 2026 Regulations.
+- Reconcile the group structure, ultimate-parent details, Kenyan entities and PINs.
+- Preserve calculations, tax records and correspondence supporting the scope assessment.
+- Check the latest KRA notice for any subsequent direction before filing or paying.
+- Obtain advice on the group’s facts; do not assume that a late notice removes continuing return or payment duties.
+
+## Official source
+
+- [KRA public notice: section 12G and the Minimum Top-Up Tax Regulations, 2026](https://www.kra.go.ke/news-center/public-notices/2413-compliance-with-section-12G-of-the-income-tax-act-cap-470-and-the-income-tax-minimum-top-up-tax-regulations%2C-2026)
+
+This is general information, not tax or legal advice for a particular group.`
+  },
+  {
+    slug: "employment-amendment-bill-kenya-2026-six-month-unfair-dismissal",
+    title: "Kenya’s Employment Amendment Bill 2026: Proposed Six-Month Unfair Dismissal Rule",
+    excerpt: "A Bill before Parliament proposes reducing the continuous-service threshold for unfair termination complaints from 13 months to six. It is a proposal, not a change to rely on yet.",
+    category: "Kenyan Law Updates",
+    date: "2026-12-03",
+    modified: "2026-12-03",
+    author: "O. Mwendwa & Company Advocates",
+    readTime: "6 min read",
+    metaDescription: "Kenya's 2026 Employment Amendment Bill proposes a six-month unfair termination threshold. See its status, proposed exceptions and practical steps now.",
+    faqs: [
+      { q: "What does Kenya's Employment Amendment Bill 2026 propose?", a: "It proposes replacing the 13-month continuous-service threshold in section 45(3) of the Employment Act with six months, and adding exceptions for specified protected grounds." },
+      { q: "Is the six-month threshold already the law?", a: "No. As at 3 December 2026, Parliament lists the Employment (Amendment) Bill, 2026 among Bills. The proposal should not be treated as an enacted amendment." },
+      { q: "What should employers and employees do while the Bill is pending?", a: "Continue to check the law currently in force, follow fair workplace processes, and preserve contracts, notices, meeting records and relevant communications. The effect of any later enactment should be checked against its commencement terms." },
+    ],
+    content: `The Employment (Amendment) Bill, 2026 proposes a change to the minimum period of continuous employment required before an employee can lodge a complaint for unfair termination under section 45(3) of the Employment Act. The Bill was published in the Kenya Gazette Supplement on 23 October 2026 and is listed by Parliament as a Bill. **It is not the same as an enacted amendment.**
+
+## What the Bill proposes
+
+The Bill would replace the current 13-month period in section 45(3) with **six months of continuous employment immediately before termination**. It also proposes a new subsection stating that the six-month requirement would not apply where termination is alleged to involve discrimination, pregnancy, trade-union membership or activity, or another ground protected by the Employment Act, the Constitution or other written law.
+
+## What employers should do now
+
+Do not change a policy or make a termination decision on the assumption that the Bill has already become law. Continue to apply the law in force and keep clear records of employment terms, performance issues, reasons for decisions, notices and disciplinary meetings. Section 41 of the Employment Act addresses notification and hearing before termination on grounds of misconduct; the proposed threshold change would not make careful procedure less important.
+
+## What employees should keep
+
+Keep copies of the contract, payslips, relevant messages, performance feedback, notices and records of any disciplinary process. If a termination has occurred, get advice promptly: eligibility and available remedies depend on the current law and the facts, and a Bill's status can change.
+
+## Check the status before acting
+
+At the time of this update, Parliament's Bills page lists the Employment (Amendment) Bill, 2026. If Parliament enacts it, the final text and commencement date—not the Bill's proposal—will determine when any change takes effect.
+
+## Official sources
+
+- [The Employment (Amendment) Bill, 2026 — National Assembly Bills No. 67](https://www.parliament.go.ke/sites/default/files/2026-11/THE%20EMPLOYMENT%20%28AMENDMENT%29%20BILL%2C%202026%20%28NATIONAL%20ASSEMBLY%20BILLS%20NO.%2067%29.pdf)
+- [Parliament: current National Assembly Bills](https://www.parliament.go.ke/the-national-assembly/house-business/bills)
+- [Employment Act, Cap. 226 — Kenya Law](https://new.kenyalaw.org/akn/ke/act/2007/11)
+
+This is general legal information, not advice on a particular employment matter.`
+  },
+  {
+    slug: "supreme-court-anticipated-profits-kenya-contract-claims-kesc-79",
+    title: "NSSF v Micro-City: Supreme Court Sets Proof Test for Lost Profits in Kenyan Contracts",
+    excerpt: "The Supreme Court’s 2026 judgment explains what evidence can support a claim for anticipated profits—and why an expert projection alone may not be enough.",
+    category: "Case Analysis",
+    date: "2026-12-03",
+    modified: "2026-12-03",
+    author: "O. Mwendwa & Company Advocates",
+    readTime: "8 min read",
+    metaDescription: "How the Supreme Court's NSSF v Micro-City judgment [2026] KESC 79 affects proof of anticipated profits in Kenyan contract claims.",
+    faqs: [
+      { q: "What did the Supreme Court decide in NSSF v Micro-City?", a: "The Court set aside the Court of Appeal's KES 103,447,136 award for anticipated profits because the record did not provide a sufficiently reliable basis for that amount. It left the other Court of Appeal orders undisturbed." },
+      { q: "Does strict proof of anticipated profits always require receipts?", a: "No. The Court said proof should be suited to the nature of the prospective loss. Contracts, bills of quantities, financial statements, historical margins, supplier quotations, contemporaneous records and properly grounded expert evidence may help, depending on the case." },
+      { q: "Can a court award less than the amount claimed?", a: "The Court said a lesser amount may be awarded where the fact of loss is established and the evidence supplies a rational basis for quantifying it. It cannot select a figure simply because some loss seems likely." },
+    ],
+    content: `In **National Social Security Fund Board of Trustees v Micro-City Computers Ltd [2026] KESC 79 (KLR)**, the Supreme Court considered how a claimant proves anticipated profits after an alleged breach of contract. The dispute arose from a contract for a CCTV and access-control system that did not proceed. The contractor claimed KES 103,447,136 in lost anticipated profits.
+
+## The distinction between proving loss and measuring it
+
+The Court treated anticipated profits as a form of contractual expectation loss. A claimant must establish that the breach caused a profit-earning loss; proving a number in an expert report is not enough by itself. The Court distinguished proof of the fact of loss from the assessment of its amount.
+
+The civil standard remains the balance of probabilities. “Strict proof” concerns the quality, particularity and cogency of evidence supporting a specifically quantified loss. It does not impose an impossible demand for receipts for revenue or costs that would only have arisen if future work had gone ahead.
+
+## Evidence must support the assumptions
+
+The judgment identifies examples of evidence that may help test a lost-profit calculation: the contract and bills of quantities, historical accounts and profit margins, supplier quotations, market prices, tax and banking records, comparable contracts, contemporaneous business records and properly grounded expert evidence. An expert can calculate the consequences of assumed facts, but the opinion does not prove those assumptions on its own.
+
+The Court set aside only the KES 103,447,136 anticipated-profit award. It did not substitute a lower figure because the record lacked a sufficiently reliable basis for doing so; the other Court of Appeal orders remained undisturbed. The judgment does not mean that anticipated profits can never be recovered. It highlights the need to connect the alleged breach, the lost performance and the claimed net profit with evidence.
+
+## Practical record-keeping in a contract dispute
+
+Keep the signed contract, specifications, variations, notices, evidence of readiness to perform, cost assumptions, supplier quotations and relevant financial records. Where projections are used, identify the assumptions and show how the underlying records support them. The proper evidence will depend on the contract and facts.
+
+## Primary source
+
+- [Supreme Court judgment: NSSF v Micro-City Computers Ltd, Petition E037 of 2025](https://supremecourt.judiciary.go.ke/wp-content/uploads/2026/10/National-Social-Security-Fund-Board-of-Trustees-vs-Micro-City-Computers-Ltd-SC-Petition-No.-E037-of-2025Judgment-30th-October-2026-1.pdf)
+
+This is general case commentary, not advice on a particular dispute.`
   },
 ];
 
