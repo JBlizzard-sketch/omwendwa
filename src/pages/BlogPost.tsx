@@ -108,6 +108,7 @@ const BlogPost = () => {
             datePublished: post.date,
             dateModified: post.modified ?? LAST_REVIEWED,
             section: post.category,
+            authorName: post.author,
             keywords: [post.category, "Kenyan law", "Nairobi advocates", post.title],
             wordCount: post.content.split(/\s+/).length,
           }),

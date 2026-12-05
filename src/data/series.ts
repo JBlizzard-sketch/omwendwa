@@ -21,7 +21,9 @@ export const series: Series[] = [
       "starting-business-kenya-legal-checklist-2026",
       "corporate-governance-kenyan-smes",
       "kenya-new-tax-laws-2026",
+      "minimum-top-up-tax-kenya-2026-deadline-next-steps",
       "commercial-disputes-adr-vs-litigation-kenya",
+      "supreme-court-anticipated-profits-kenya-contract-claims-kesc-79",
       "data-protection-act-kenya-business-compliance-guide",
       "beneficial-ownership-kenya-companies-filing-guide",
       "debt-recovery-kenya-small-claims-court-guide",
@@ -43,7 +45,7 @@ export const series: Series[] = [
     description:
       "Title, boundaries, evictions, contracts, terminations and redundancy. Two subjects that generate more litigation in Kenya than almost anything else, explained in plain language.",
     accent: "from-secondary to-secondary/30",
-    postSlugs: ["land-disputes-kenya-property-owners", "buying-land-kenya-due-diligence-checklist", "employment-law-kenyan-workers-rights"],
+    postSlugs: ["land-disputes-kenya-property-owners", "buying-land-kenya-due-diligence-checklist", "employment-law-kenyan-workers-rights", "employment-amendment-bill-kenya-2026-six-month-unfair-dismissal"],
   },
 ];
 

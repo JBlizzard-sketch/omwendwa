@@ -123,7 +123,9 @@ export const articleSchema = (article: {
   keywords: article.keywords?.join(", "),
   wordCount: article.wordCount,
   inLanguage: "en-KE",
-  author: { "@type": "Person", name: article.authorName ?? "Rachel Mwendwa", url: abs("/about") },
+  author: article.authorName === FIRM_NAME
+    ? { "@type": "Organization", "@id": ORG_ID, name: article.authorName, url: SITE_URL }
+    : { "@type": "Person", name: article.authorName ?? "Rachel Mwendwa", url: abs("/about") },
   publisher: { "@id": ORG_ID },
 });
 
